@@ -1,0 +1,4 @@
+Py3Plex is a simple, python-based multiplex network visualization library.
+
+Many real-world phenomena can be efficiently modeled with multiplex networks, i.e. networks
+with multiple types of nodes and edges. This library provides the necessary primitives to draw and analyse some basic networks.
